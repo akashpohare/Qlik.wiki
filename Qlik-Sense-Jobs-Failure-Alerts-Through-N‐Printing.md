@@ -9,3 +9,5 @@ This branch consists of the QVF and N-Printing report template which is used to 
 The reason why condition is set is because even if there are no failures, the N-Printing would have captured the empty table and sent the report. Hence a condition is applied in N-printing task execution.
 
 ![image](https://github.com/akashpohare/Qlik/assets/63837561/e4984992-da89-4c96-9432-72b7c2ba715d)
+
+Here, I have used value type  as variable where i have passed a variable which is created in the Qlik Sense application which changes the value to 1 when there is a failure happened and table is populated with the details.
