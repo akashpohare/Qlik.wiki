@@ -1,0 +1,2 @@
+This dashboard gives you insights into the number of users synched into QMC, and their attributes such as names, and AD groups where users are present.
+It also provides details such as active status, license allocated and count, type of license, streamwise user access, and license distribution. It shows the user creation and license usage trend over time by months. This dashboard also provides you the details for the cleanup to be done such as users not accessing the Qlik Sense for the last 180 days or users who are inactive in AD.
