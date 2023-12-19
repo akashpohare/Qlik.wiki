@@ -1,0 +1,3 @@
+### Qlik Sense Dashboard - Unpublished Apps Monitoring
+
+This dashboard collects the data of unpublished apps that have not been modified or reloaded in the last 2 months.
