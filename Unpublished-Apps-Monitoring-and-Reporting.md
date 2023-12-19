@@ -18,4 +18,6 @@ It maps the app owner to their email which we are going to use as recipients in 
 
 ### Create a data source connection to the Qlik Sense application
 
+       This will load the metadata and objects from Qlik Sense app
+
 ![image](https://github.com/akashpohare/Qlik/assets/63837561/b25f08fe-8d07-4218-bfa9-cc15f7b57203)
