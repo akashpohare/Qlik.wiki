@@ -15,3 +15,7 @@ It maps the app owner to their email which we are going to use as recipients in 
 
        
 ![image](https://github.com/akashpohare/Qlik/assets/63837561/74b67cd3-988c-43b5-9d94-60d1c02bc9bc)
+
+### Create a data source connection to the Qlik Sense application
+
+![image](https://github.com/akashpohare/Qlik/assets/63837561/b25f08fe-8d07-4218-bfa9-cc15f7b57203)
