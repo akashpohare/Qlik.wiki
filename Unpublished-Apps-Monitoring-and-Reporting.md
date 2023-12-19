@@ -9,7 +9,7 @@ It maps the app owner to their email which we are going to use as recipients in 
 
 ### How to create reports using Mail and Deploy
 
-### Create a Workspace 
+### Create a Workspace and activate it
 
        This is used to separate your projects or development work from production
 
