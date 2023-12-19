@@ -9,7 +9,9 @@ It maps the app owner to their email which we are going to use as recipients in 
 
 ### How to create reports using Mail and Deploy
 
-### 1 Create a Workspace 
+### Create a Workspace 
 
        This is used to separate your projects or development work from production
 
+       
+![image](https://github.com/akashpohare/Qlik/assets/63837561/74b67cd3-988c-43b5-9d94-60d1c02bc9bc)
