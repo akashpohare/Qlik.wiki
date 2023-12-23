@@ -1,4 +1,4 @@
-### File Size monitoring on Qlik servers
+### 1. File Size monitoring on Qlik servers
 
 It is often required that we have to keep checking the server disk space and file size where Qlik Sense is running making sure that the disk has enough space so that Qlik Sense is up and running and also data storage is available to store new QVD's or files.
 
@@ -39,4 +39,4 @@ The above PowerShell script takes multiple network folder as input and generates
 
 All the Qlik Sense files are uploaded in the Code section.
 
-### Disk space monitoring and reporting on Qlik Servers
+### 2. Disk space monitoring and reporting on Qlik Servers
