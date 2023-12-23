@@ -37,3 +37,27 @@ It maps the app owner to their email which we are going to use as recipients in 
 ![image](https://github.com/akashpohare/Qlik/assets/63837561/4f1fe956-7168-46bd-ae56-9706446cd41c)
 
    The HTML report template is added in the files section.
+
+   Create another excel report to attach to the email which includes details of the apps and modified date. In this excel report table from Qlik Sense  
+   can be added.
+
+### Create a value table to fetch the list of email ID's so that recipients can be added dynamically. Once created synch the value table.
+
+    
+![image](https://github.com/akashpohare/Qlik/assets/63837561/a54377a0-38a4-416f-a96d-896df61fbd99)
+
+### Create task to trigger the emails with report.
+
+    Here, since we want to send emails dynamically to different users with content restricted to them only, we have to create a loop over the "Email" 
+    address field.
+
+    The task action trigger flow is shown below.
+    
+    
+![image](https://github.com/akashpohare/Qlik/assets/63837561/2266e23d-4850-49f7-95a1-0a13a6ceddf6)
+
+    One of the action to create a cycle through "Email" address is shown below.
+
+![image](https://github.com/akashpohare/Qlik/assets/63837561/ed8b840d-18c4-47cc-8ae0-b6f6c87c6ede)
+
+
