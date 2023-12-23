@@ -28,3 +28,11 @@ The output file "FileSizeMonitoring.csv" is also added for reference.
    In Start in, provide path to the folder where Power Shell script is located.
 
    \\nodew8306\DiskSpace\FileShare
+
+4. Create a execution task.
+
+### Analyzing the data and generating the reports
+
+The above PowerShell script takes multiple network folder as input and generates different CSV files as output. The Qlik Sense application loads all these files with mapping created to analyze all these files with different data structure.
+
+All the Qlik Sense files are uploaded in the Code section.
